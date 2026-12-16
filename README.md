@@ -1,5 +1,5 @@
 <div dir="rtl" align="right">
-
+<meta charset="utf-8">
 <h1>سياسة الخصوصية – Weatherly (طقسي)</h1>
 
 <p><strong>تاريخ آخر تحديث:</strong> 16 ديسمبر 2026<br>
